@@ -1,0 +1,90 @@
+/* Parent Portal Specific Styles */
+
+/* Dashboard */
+.parent-dashboard .welcome-section {
+    margin-bottom: 2rem;
+}
+
+/* Upcoming Vaccinations */
+.upcoming-vaccinations {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.vaccination-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem 1rem;
+    background: #f8fafc;
+    border-radius: 8px;
+    border-left: 3px solid var(--info);
+}
+
+.vaccination-item.overdue {
+    border-left-color: var(--danger);
+    background: #fef2f2;
+}
+
+.vaccination-item .vaccine-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.vaccination-item .vaccine-name {
+    font-weight: 600;
+}
+
+.vaccination-item .child-name {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.vaccination-item .vaccine-date {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+/* Booking Form */
+.booking-form-container {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.booking-form-container .form-group {
+    margin-bottom: 1.25rem;
+}
+
+/* Hospital List */
+.hospital-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1rem;
+}
+
+.hospital-card {
+    padding: 1rem;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    transition: all 0.2s ease;
+}
+
+.hospital-card:hover {
+    border-color: var(--primary-color);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.hospital-card h4 {
+    margin: 0 0 0.25rem 0;
+}
+
+.hospital-card .hospital-location {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.hospital-card .hospital-contact {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
